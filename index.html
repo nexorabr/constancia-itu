@@ -1,0 +1,130 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Padaria Constância | Itu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Libre+Franklin:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cafe:#2a1a12;--verm:#b5221c;--verm2:#8c1712;--creme:#f4ede2;--mad:#8a5a34;--mar:#e6dccb;--tx:#2a1a12}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Libre Franklin',system-ui,sans-serif;background:var(--creme);color:var(--tx);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Abril Fatface',serif;font-weight:400;line-height:1.02}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.rot{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--verm2);margin-bottom:14px}
+.esc .rot{color:#f2b9a8}
+.btn{display:inline-block;padding:15px 26px;font-weight:700;text-decoration:none;background:var(--verm);color:#fff;border-radius:2px;box-shadow:5px 5px 0 var(--cafe)}
+.btn.cl{background:var(--creme);color:var(--cafe);box-shadow:5px 5px 0 var(--verm)}
+/* topo */
+.topo{background:var(--cafe);color:var(--creme);padding:0}
+.topo .foto{aspect-ratio:4/3.2;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.topo .tx{padding:36px 20px 56px}
+.topo .logo{font-weight:700;letter-spacing:.2em;font-size:.8rem;text-transform:uppercase;color:#f2b9a8;margin-bottom:18px}
+.topo h1{font-size:clamp(3rem,13vw,6.4rem);margin-bottom:20px}
+.topo h1 em{font-style:normal;color:#f2b9a8}
+.topo p{max-width:34ch;font-size:1.15rem;margin-bottom:28px;color:#ecdfcf}
+.bt{display:flex;flex-wrap:wrap;gap:16px}
+.faixa{background:var(--verm);color:#fff;padding:22px 0;text-align:center}
+.faixa b{font-family:'Abril Fatface';font-size:2.2rem;font-weight:400;margin-right:10px;vertical-align:middle}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.deps h2,.ped h2,.duv h2,.hor h2{font-size:clamp(2.2rem,8vw,3.6rem);margin-bottom:34px}
+.grade{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.card{background:#fff;box-shadow:8px 8px 0 var(--mad);min-width:0}
+.card .pic img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.cb{padding:22px 22px 26px}
+.cb .n{font-family:'Abril Fatface';color:var(--verm);font-size:1.4rem}
+.cb h3{font-size:2rem;margin:4px 0 10px}
+.cb p{margin-bottom:18px}
+.pedir{display:inline-block;background:var(--cafe);color:var(--creme);padding:13px 20px;font-weight:700;text-decoration:none}
+/* casa */
+.casa{background:var(--verm);color:#fff}
+.casa .pic img{width:100%;aspect-ratio:16/9;object-fit:cover;border:6px solid var(--creme)}
+.casa p.fr{font-family:'Abril Fatface';font-size:clamp(1.8rem,6vw,3rem);line-height:1.1;margin-top:34px;max-width:20ch}
+.casa .rot{color:#ffd2c4}
+/* galeria */
+.gal{background:var(--mar)}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.g .pic img{width:100%;aspect-ratio:1;object-fit:cover}
+.g0,.g5{grid-column:1/-1}.g0 .pic img,.g5 .pic img{aspect-ratio:16/10}
+/* depoimentos */
+.deps{background:var(--cafe);color:var(--creme)}
+.dep{background:#3a251a;padding:26px;margin-bottom:20px;border-left:6px solid var(--verm)}
+.st{color:#ffd37a;letter-spacing:.15em;margin-bottom:10px}
+.dep blockquote{font-size:1.08rem;margin-bottom:14px}
+.dep figcaption{color:#f2b9a8;font-weight:700;font-size:.9rem}
+/* pedido */
+.ped form{background:#fff;padding:26px;box-shadow:8px 8px 0 var(--verm)}
+.ped fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.ped legend{font-family:'Abril Fatface';font-size:1.5rem;margin-bottom:14px}
+.ped label:has(input[type=checkbox]){border:2px solid var(--cafe);padding:12px 14px;display:flex;align-items:center;font-weight:500;background:var(--creme)}
+.ped label:has(input[type=checkbox]:checked){background:var(--cafe);color:var(--creme)}
+.ped label:has(:focus-visible){outline:3px solid var(--verm);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--cafe);padding:12px;margin:8px 0 18px;font-family:inherit;background:#fff}
+.ped [data-msg]{background:var(--creme);padding:14px;margin-bottom:18px;font-size:.98rem}
+.ped .btn{display:block;text-align:center}
+/* duvidas */
+details{border-bottom:2px solid var(--cafe);padding:6px 0}
+summary{font-weight:700;font-size:1.1rem}
+details p{padding:4px 0 16px;max-width:60ch}
+/* horario */
+.hor{background:var(--cafe);color:var(--creme);padding-bottom:120px}
+.hor ul{list-style:none;padding:0;margin-bottom:26px}
+.hor li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #5a3c2c}
+.hor .end{margin-bottom:24px;font-size:1.1rem}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;transform:translateY(170%);transition:transform .3s;text-align:center;z-index:9}
+.fixo.v{transform:none}
+@media(min-width:900px){
+ section{padding:110px 0}
+ .topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:92vh}
+ .topo .foto{aspect-ratio:auto;order:2;height:100%}
+ .topo .tx{align-self:center;padding:60px 6vw}
+ .grade{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .card:last-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .card:last-child .pic img{height:100%;aspect-ratio:auto}
+ .card:last-child .cb{align-self:center;padding:40px}
+ .gg{grid-template-columns:repeat(3,minmax(0,1fr))}.g0,.g5{grid-column:span 3}
+ .ped .wrap{max-width:760px}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="topo">
+ <div class="foto"><img src="img/hero.jpg" alt="Trança de açúcar cristal" fetchpriority="high"></div>
+ <div class="tx">
+  <div class="logo" data-abre="0">Padaria Constância · Itu</div>
+  <h1 data-abre="1">Pão, café e <em>almoço</em> na Praça Duque de Caxias</h1>
+  <p data-abre="2">Trança, cappuccino, baguete e prato feito. Escolha, monte o pedido e mande no WhatsApp.</p>
+  <div class="bt" data-abre="3" data-cta-topo><a data-btn class="btn" href="#pedido">Monte o seu pedido</a><a data-btn class="btn cl" href="#vitrine">Ver o que tem</a></div>
+ </div>
+</header>
+<div class="faixa"><b>4,4</b> nota no Google · 808 avaliações</div>
+<section class="vit" id="vitrine"><div class="wrap"><div class="rot">A vitrine</div><h2>O que a casa serve</h2><div class="grade">
+<article class="card" data-entra="foto"><div class="pic"><img src="img/tranca.jpg" alt="Trança de açúcar cristal" loading="lazy"></div><div class="cb"><span class="n">01</span><h3>Trança de açúcar cristal</h3><p>Trança dourada com açúcar cristal por cima, para o café ou o lanche.</p><a data-btn class="pedir" href="https://wa.me/5511978228465?text=Oi%2C%20Padaria%20Const%C3%A2ncia%21%20Vim%20pelo%20site%20e%20quero%20a%20tran%C3%A7a%20de%20a%C3%A7%C3%BAcar%20cristal.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cappuccino-flow.jpg" alt="Cappuccino" loading="lazy"></div><div class="cb"><span class="n">02</span><h3>Cappuccino</h3><p>Cappuccino na caneca de cerâmica, com desenho de chocolate na espuma.</p><a data-btn class="pedir" href="https://wa.me/5511978228465?text=Oi%2C%20Padaria%20Const%C3%A2ncia%21%20Vim%20pelo%20site%20e%20quero%20um%20cappuccino.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/prato.jpg" alt="Prato feito" loading="lazy"></div><div class="cb"><span class="n">03</span><h3>Prato feito</h3><p>Bife com batata frita e arroz, servido no prato grande.</p><a data-btn class="pedir" href="https://wa.me/5511978228465?text=Oi%2C%20Padaria%20Const%C3%A2ncia%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20prato%20feito%20de%20hoje.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cafe-salgado.jpg" alt="Café com salgado" loading="lazy"></div><div class="cb"><span class="n">04</span><h3>Café com salgado</h3><p>Café preto na xícara branca e salgado quentinho ao lado.</p><a data-btn class="pedir" href="https://wa.me/5511978228465?text=Oi%2C%20Padaria%20Const%C3%A2ncia%21%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20com%20salgado.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/baguete-flow.jpg" alt="Baguetes" loading="lazy"></div><div class="cb"><span class="n">05</span><h3>Baguetes</h3><p>Baguetes douradas no cesto, uma delas com cobertura gratinada.</p><a data-btn class="pedir" href="https://wa.me/5511978228465?text=Oi%2C%20Padaria%20Const%C3%A2ncia%21%20Vim%20pelo%20site%20e%20quero%20baguetes.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></div></section>
+<section class="casa"><div class="wrap"><div class="rot">A casa</div><h2>Salão no Centro de Itu</h2><div data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Salão da Padaria Constância" loading="lazy"></div></div><p class="fr" data-palavras>Mesa posta para o café da manhã e para o almoço.</p></div></section>
+<section class="gal"><div class="wrap"><div class="rot">Da mesa</div><h2>De perto</h2><div class="gg"><div class="g g0" data-entra="foto"><div class="pic"><img src="img/tranca-det.jpg" alt="" loading="lazy"></div></div><div class="g g1" data-entra="foto"><div class="pic"><img src="img/prato-det.jpg" alt="" loading="lazy"></div></div><div class="g g2" data-entra="foto"><div class="pic"><img src="img/baguete-det.jpg" alt="" loading="lazy"></div></div><div class="g g3" data-entra="foto"><div class="pic"><img src="img/cappuccino-det.jpg" alt="" loading="lazy"></div></div><div class="g g4" data-entra="foto"><div class="pic"><img src="img/salgado-det.jpg" alt="" loading="lazy"></div></div><div class="g g5" data-entra="foto"><div class="pic"><img src="img/tranca.jpg" alt="" loading="lazy"></div></div></div></div></section>
+<section class="deps esc"><div class="wrap"><div class="rot">No Google</div><h2>Quem deu 5 estrelas</h2><figure class="dep" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Fomos em uma segunda-feira almoçar. Cardápio variado para o almoço e preços justos. Atendimento rápido e cordial. Vale a pena conhecer se estiver passando por Itu.</blockquote><figcaption>Thiago A., no Google</figcaption></figure><figure class="dep" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Padaria maravilhosa! Com opções também de almoço. Todos os pratos muito bem preparados e excelente atendimento. Recomendo!</blockquote><figcaption>Letícia M., no Google</figcaption></figure><figure class="dep" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Comida excelente e Saborosa. Preço justo. Melhor executivo de Itu disparado. Custo e benefício nota 10 !!!!!!</blockquote><figcaption>Silas S., no Google</figcaption></figure></div></section>
+<section class="ped" id="pedido"><div class="wrap"><div class="rot">Pedido</div><h2>Monte o seu pedido</h2>
+<form data-pedido="5511978228465" data-oi="Oi, Padaria Constância! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="trança" checked>Trança</label><label><input type="checkbox" value="cappuccino">Cappuccino</label><label><input type="checkbox" value="prato feito">Prato feito</label><label><input type="checkbox" value="café com salgado">Café com salgado</label><label><input type="checkbox" value="baguetes">Baguetes</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Padaria Constância! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5511978228465" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="wrap"><div class="rot">Dúvidas</div><h2>Perguntas rápidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha os itens em "Monte o seu pedido" e envie no WhatsApp. A mensagem já vai escrita.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Tem almoço?</summary><p>Sim, tem prato feito. Pergunte no WhatsApp o cardápio do dia.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sexta, das 6h45 às 18h. Sábado e domingo fechado.</p></details>
+<details><summary>Fazem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Onde fica?</summary><p>Praça Duque de Caxias, 42, Centro, Itu - SP.</p></details></div></section>
+<section class="hor esc"><div class="wrap"><div class="rot">Horário e endereço</div><h2>Venha tomar um café</h2>
+<ul><li><span>Segunda a sexta</span><b>6h45 às 18h</b></li><li><span>Sábado</span><b>Fechado</b></li><li><span>Domingo</span><b>Fechado</b></li></ul>
+<p class="end">Praça Duque de Caxias, 42 · Centro · Itu - SP</p>
+<div class="bt"><a data-btn class="btn cl" href="https://maps.google.com/?cid=5470539196849654879" target="_blank" rel="noopener">Ver no mapa</a><a data-btn class="btn" href="https://wa.me/5511978228465" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></section>
+<a data-btn class="btn fixo" id="fixo" href="https://wa.me/5511978228465?text=Oi%2C%20Padaria%20Const%C3%A2ncia%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('v',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
